@@ -9,7 +9,7 @@ const mono = DM_Mono({ subsets: ["latin"], weight: "400", variable: "--font-mono
 
 const title = "Segun Ayanloye | QA Engineer & Technology Entrepreneur";
 const description =
-  "Segun Ayanloye is a Software QA Engineer with 5+ years in fintech, banking and payments. He has trained 100+ QA engineers and founded Sam-tech QA Academy.";
+  "Segun Ayanloye is a Software QA Engineer with 5+ years in fintech, banking and payments. Founder of Sam-tech QA Academy and trainer of 100+ QA engineers.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
