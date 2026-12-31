@@ -65,8 +65,8 @@ export default function Home() {
               on software quality, test automation and building practical digital products.
             </p>
             <div className="actions">
-              <a className="button button-primary" href="#work">
-                Explore my work <ArrowUpRight size={18} aria-hidden="true" />
+              <a className="button button-primary" href={profile.linkedin} target="_blank" rel="noreferrer">
+                <Linkedin size={18} aria-hidden="true" /> Message me on LinkedIn
               </a>
               <a className="cv-link" href={profile.cv} target="_blank" rel="noreferrer">
                 View my CV <ArrowUpRight size={17} aria-hidden="true" />
