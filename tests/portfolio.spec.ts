@@ -37,6 +37,14 @@ test("The profile photo loads", async ({ page }) => {
   await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
 });
 
+test("The ID card keeps swinging", async ({ page }) => {
+  const swing = page.locator(".badge-swing");
+  const angle = () => swing.evaluate((card) => new DOMMatrix(getComputedStyle(card).transform).b);
+  await page.waitForTimeout(3000);
+  await expect.poll(angle).toBeGreaterThan(0.03);
+  await expect.poll(angle).toBeLessThan(-0.03);
+});
+
 test("The page never scrolls sideways", async ({ page }) => {
   const overflow = await page.evaluate(
     () => document.documentElement.scrollWidth - window.innerWidth,

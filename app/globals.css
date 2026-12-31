@@ -21,6 +21,7 @@ body {
   color: var(--text);
   font: 400 17px/1.65 var(--sans);
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip; /* the swinging card can pass the edge on very small phones */
 }
 h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
 h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.15; letter-spacing: -0.03em; font-weight: 700; }
@@ -75,7 +76,7 @@ ol, ul, dl, dd, figure { margin: 0; padding: 0; list-style: none; }
 .location { margin-top: 6px; font-size: 15px; color: var(--muted); }
 
 .badge-stage { align-self: stretch; display: grid; justify-items: center; }
-.badge-swing { display: flex; flex-direction: column; align-items: center; transform-origin: 50% 0; animation: swing 2.6s ease-out both; }
+.badge-swing { display: flex; flex-direction: column; align-items: center; transform-origin: 50% 0; animation: swing 2.4s ease-in-out -1.2s infinite alternate; will-change: transform; }
 .lanyard { width: 26px; flex: 1; min-height: 70px; background: linear-gradient(90deg, #3b78cf, var(--blue) 50%, #3b78cf); }
 .badge { width: 312px; padding: 16px 16px 22px; background: var(--raised); border: 1px solid rgba(133, 184, 255, 0.4); border-radius: 18px; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45); margin-bottom: 56px; }
 .badge-slot { width: 58px; height: 10px; margin: 0 auto 16px; border-radius: 5px; background: var(--bg); }
@@ -83,11 +84,8 @@ ol, ul, dl, dd, figure { margin: 0; padding: 0; list-style: none; }
 .badge-name { margin-top: 18px; font: 700 26px/1.2 var(--display); letter-spacing: -0.025em; }
 .badge-role { margin-top: 4px; font-size: 16px; color: #b9d5ff; }
 @keyframes swing {
-  0% { transform: rotate(5deg); }
-  25% { transform: rotate(-3.2deg); }
-  50% { transform: rotate(1.8deg); }
-  75% { transform: rotate(-0.8deg); }
-  100% { transform: rotate(0); }
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(4deg); }
 }
 
 /* Experience */
