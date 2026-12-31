@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-31",
+  "tests": [
+    {
+      "title": "Every menu link leads to a real section",
+      "passed": true
+    },
+    {
+      "title": "The menu works at this screen size",
+      "passed": true
+    },
+    {
+      "title": "The CV opens as a PDF",
+      "passed": true
+    },
+    {
+      "title": "The profile photo loads",
+      "passed": true
+    },
+    {
+      "title": "The page never scrolls sideways",
+      "passed": true
+    },
+    {
+      "title": "No accessibility violations",
+      "passed": true
+    }
+  ]
+}

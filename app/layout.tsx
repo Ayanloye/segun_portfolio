@@ -1,20 +1,31 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { DM_Mono, DM_Sans, Manrope } from "next/font/google";
+import { profile, siteUrl } from "./content";
 import "./globals.css";
 
+const sans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
+const display = Manrope({ subsets: ["latin"], variable: "--font-display" });
+const mono = DM_Mono({ subsets: ["latin"], weight: "400", variable: "--font-mono" });
+
+const title = "Segun Ayanloye | QA Engineer & Technology Entrepreneur";
+const description =
+  "Segun Ayanloye is a Software QA Engineer with 5+ years in fintech, banking and payments, covering test automation, API testing and performance testing.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ayanloyesegun.com"),
-  title: "Segun Ayanloye | QA Engineer & Technology Entrepreneur",
-  description: "Segun Ayanloye is a Software Quality Assurance Engineer with 5+ years of experience in fintech, banking, payment platforms, QA automation, API testing and performance testing.",
-  keywords: ["Software Quality Assurance Engineer", "Senior QA Engineer", "QA Automation", "Cypress", "Playwright", "Selenium", "Appium", "JavaScript", "TypeScript", "Python", "API Testing", "Postman", "JMeter", "Performance Testing", "Regression Testing", "Functional Testing", "UAT", "End-to-End Testing", "Fintech QA", "Banking Software Testing", "SQL", "MongoDB", "GitHub Actions", "GitLab CI/CD", "Agile", "Scrum", "Defect Management", "Segun Ayanloye"],
-  openGraph: {
-    title: "Segun Ayanloye | QA Engineer & Technology Entrepreneur",
-    description: "Software QA Engineer with 5+ years of experience across fintech, banking, payments, automation, API and performance testing.",
-    url: "https://ayanloyesegun.com",
-    siteName: "Segun Ayanloye",
-    type: "website"
-  }
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { title, description, url: "/", siteName: profile.name, type: "website" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
+export const viewport: Viewport = { themeColor: "#070b14", colorScheme: "dark" };
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+  return (
+    <html lang="en" className={`${sans.variable} ${display.variable} ${mono.variable}`}>
+      <body>{children}</body>
+    </html>
+  );
 }

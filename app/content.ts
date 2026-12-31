@@ -1,0 +1,97 @@
+// All the words on the site live here. Edit this file to update the page.
+
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "ayanloye-segun-portfolio.vercel.app"}`;
+
+export const profile = {
+  name: "Segun Ayanloye",
+  role: "Software QA Engineer",
+  // Set NEXT_PUBLIC_CONTACT_EMAIL in Vercel. Without it, contact buttons go to LinkedIn.
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
+  cv: "/Segun-Ayanloye-CV.pdf",
+  linkedin: "https://linkedin.com/in/segun-ayanloye-9a1baa275",
+  // Add your profile URL (e.g. "https://github.com/your-username") and the link appears.
+  github: "",
+};
+
+export const nav = [
+  { label: "Experience", href: "#experience" },
+  { label: "Products", href: "#work" },
+  { label: "Skills", href: "#expertise" },
+  { label: "About", href: "#about" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const jobs = [
+  {
+    dates: "Mar 2024 – Present",
+    title: "Senior Software Quality Assurance Engineer",
+    company: "Access Bank Plc",
+    summary:
+      "Testing digital banking applications, including Flexcube 14 and QuickBucks 3.0. I plan and run functional, regression, performance and system integration testing, and UAT with business teams.",
+  },
+  {
+    dates: "Nov 2022 – Mar 2024",
+    title: "Lead Software Quality Assurance Analyst",
+    company: "Prunedge Development Technologies",
+    highlight: "Led a team of six QA engineers",
+    summary:
+      "Designed test plans, cases and scripts, managed defects in Jira, and supported Cypress automation and process improvements.",
+  },
+  {
+    dates: "Jun 2021 – Sep 2022",
+    title: "QA Automation Tester",
+    company: "ITEX Integrated Services",
+    highlight: "Cut test execution time by 20%",
+    summary:
+      "Wrote Selenium (Python) and JMeter scripts, tested Android and Linux POS systems, and contributed GitHub Actions CI/CD workflows.",
+  },
+  {
+    dates: "Dec 2020 – Jun 2021",
+    title: "Software Quality Assurance Engineer",
+    company: "Wesley Microfinance Bank",
+    summary:
+      "Ran functional and regression testing, documented defects, reviewed requirements, and developed test plans and scenarios with delivery stakeholders.",
+  },
+];
+
+export const products = [
+  {
+    name: "Clinexas",
+    field: "Healthcare",
+    description:
+      "A laboratory management system for diagnostic workflows, reporting, patient records and multi-branch operations.",
+    link: "https://www.clinexas.com",
+    linkLabel: "Visit clinexas.com",
+  },
+  {
+    name: "Skulwise",
+    field: "Education",
+    description:
+      "A school management platform for administration, student records, finance, results and digital learning.",
+    link: "https://skulwise.com",
+    linkLabel: "Visit skulwise.com",
+  },
+];
+
+export const concept = {
+  name: "QualiFlow",
+  description:
+    "A concept for an AI-powered QA platform that brings test design, execution, defect reporting and release quality into one place.",
+};
+
+export const skills = [
+  { name: "Test automation", items: ["Playwright", "Cypress", "Selenium", "Appium"] },
+  { name: "API and performance", items: ["Postman", "Newman", "JMeter", "REST APIs"] },
+  { name: "Manual testing", items: ["Functional", "Regression", "Exploratory", "UAT"] },
+  { name: "Languages and data", items: ["JavaScript", "TypeScript", "Python", "SQL", "MongoDB"] },
+  { name: "Delivery", items: ["GitHub Actions", "GitLab CI/CD", "Git", "Jira"] },
+];
+
+export const training = [
+  { name: "Mobile test automation: Appium with Python", from: "Udemy, 2024" },
+  { name: "Web test automation: Cypress with JavaScript", from: "Testify Academy, 2022" },
+  { name: "Playwright with JavaScript, Selenium with Python", from: "RCV Academy, 2022" },
+  { name: "Manual, API and performance testing", from: "Eddie Training and IT, 2019–2020" },
+];
