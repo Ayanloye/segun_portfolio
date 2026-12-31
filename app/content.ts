@@ -9,6 +9,7 @@ export const profile = {
   role: "Software QA Engineer",
   // Set NEXT_PUBLIC_CONTACT_EMAIL in Vercel. Without it, contact buttons go to LinkedIn.
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
+  phone: "+234 701 912 9782",
   cv: "/Segun-Ayanloye-CV.pdf",
   linkedin: "https://linkedin.com/in/segun-ayanloye-9a1baa275",
   // Add your profile URL (e.g. "https://github.com/your-username") and the link appears.
@@ -16,11 +17,29 @@ export const profile = {
 };
 
 export const nav = [
-  { label: "Experience", href: "#experience" },
-  { label: "Products", href: "#work" },
-  { label: "Skills", href: "#expertise" },
   { label: "About", href: "#about" },
+  { label: "Expertise", href: "#expertise" },
+  { label: "Experience", href: "#experience" },
+  { label: "Selected work", href: "#work" },
   { label: "Contact", href: "#contact" },
+];
+
+export const expertise = [
+  {
+    title: "Software Quality Assurance",
+    description: "Manual and automation testing across web applications, APIs and digital financial services.",
+    href: "#experience",
+  },
+  {
+    title: "Test Automation",
+    description: "Building maintainable automated checks with modern testing tools and structured test frameworks.",
+    href: "#tests",
+  },
+  {
+    title: "Technology Entrepreneurship",
+    description: "Taking software products from ideas through development, launch and continuous improvement.",
+    href: "#work",
+  },
 ];
 
 export const jobs = [
@@ -82,11 +101,10 @@ export const concept = {
 };
 
 export const skills = [
-  { name: "Test automation", items: ["Playwright", "Cypress", "Selenium", "Appium"] },
-  { name: "API and performance", items: ["Postman", "Newman", "JMeter", "REST APIs"] },
-  { name: "Manual testing", items: ["Functional", "Regression", "Exploratory", "UAT"] },
-  { name: "Languages and data", items: ["JavaScript", "TypeScript", "Python", "SQL", "MongoDB"] },
-  { name: "Delivery", items: ["GitHub Actions", "GitLab CI/CD", "Git", "Jira"] },
+  { name: "Test Automation", items: ["Playwright", "Cypress", "Selenium", "Appium"] },
+  { name: "API & Performance Testing", items: ["Postman", "Newman", "JMeter", "REST APIs"] },
+  { name: "Quality Engineering", items: ["Manual testing", "Regression", "Exploratory", "UAT"] },
+  { name: "CI/CD & Engineering", items: ["GitHub Actions", "Git", "DevOps workflows"] },
 ];
 
 export const training = [

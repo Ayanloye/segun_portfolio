@@ -19,6 +19,12 @@ test("The menu works at this screen size", async ({ page, isMobile }) => {
   await expect(page.locator("#contact")).toBeInViewport();
 });
 
+test("The phone number can be tapped to call", async ({ page }) => {
+  const phone = page.locator("#contact a[href^='tel:']");
+  await expect(phone).toBeVisible();
+  await expect(phone).toHaveAttribute("href", /^tel:\+\d{13}$/);
+});
+
 test("The CV opens as a PDF", async ({ request }) => {
   const cv = await request.get("/Segun-Ayanloye-CV.pdf");
   expect(cv.status()).toBe(200);

@@ -18,7 +18,7 @@ export default function Image() {
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 112, letterSpacing: -4 }}>{profile.name}</div>
           <div style={{ fontSize: 38, color: "#a9b7cb", marginTop: 20 }}>
-            Quality engineering for software that moves money
+            Building quality software. Creating technology that matters.
           </div>
         </div>
       </div>
