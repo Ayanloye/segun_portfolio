@@ -22,6 +22,10 @@
       "passed": true
     },
     {
+      "title": "The ID card keeps swinging",
+      "passed": true
+    },
+    {
       "title": "The page never scrolls sideways",
       "passed": true
     },

@@ -20,6 +20,7 @@ export const nav = [
   { label: "About", href: "#about" },
   { label: "Expertise", href: "#expertise" },
   { label: "Experience", href: "#experience" },
+  { label: "Teaching", href: "#teaching" },
   { label: "Selected work", href: "#work" },
   { label: "Contact", href: "#contact" },
 ];
@@ -74,6 +75,15 @@ export const jobs = [
       "Ran functional and regression testing, documented defects, reviewed requirements, and developed test plans and scenarios with delivery stakeholders.",
   },
 ];
+
+export const teaching = {
+  trained: "100+",
+  countries: ["Nigeria", "Kenya", "Ghana", "United Kingdom", "United States"],
+  roles: [
+    { title: "Founder", place: "Sam-tech QA Academy" },
+    { title: "Software QA Tutor", place: "Conclase Academy" },
+  ],
+};
 
 export const products = [
   {

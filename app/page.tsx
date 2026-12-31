@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { CopyEmail } from "@/components/CopyEmail";
 import { MobileNav } from "@/components/MobileNav";
-import { concept, expertise, jobs, nav, products, profile, siteUrl, skills, training } from "./content";
+import { concept, expertise, jobs, nav, products, profile, siteUrl, skills, teaching, training } from "./content";
 import lastRunData from "./last-run.json";
 
 const lastRun: { date: string; tests: { title: string; passed: boolean }[] } = lastRunData;
@@ -72,6 +72,9 @@ export default function Home() {
                 View my CV <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </div>
+            <p className="credential">
+              {teaching.trained} QA engineers trained. Founder of {teaching.roles[0].place}.
+            </p>
             <p className="location">Based in Nigeria, working globally</p>
           </div>
 
@@ -183,11 +186,32 @@ export default function Home() {
           </ol>
         </section>
 
+        <section className="wrap section section-joined" id="teaching">
+          <p className="eyebrow">04 / Teaching</p>
+          <h2>Training the next <em>QA engineers.</em></h2>
+          <div className="teaching">
+            <div>
+              <p className="trained"><strong>{teaching.trained}</strong> QA engineers trained</p>
+              <ul className="countries" aria-label="Countries">
+                {teaching.countries.map((country) => <li key={country}>{country}</li>)}
+              </ul>
+            </div>
+            <ul className="teaching-roles">
+              {teaching.roles.map((role) => (
+                <li key={role.place}>
+                  <h3>{role.place}</h3>
+                  <p>{role.title}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="band" id="work">
           <div className="wrap section">
             <div className="section-head">
               <div>
-                <p className="eyebrow">04 / Selected work</p>
+                <p className="eyebrow">05 / Selected work</p>
                 <h2>Ideas turned into <em>digital experiences.</em></h2>
               </div>
               <p>Building software as well as testing it keeps me close to the people who use it.</p>
@@ -216,7 +240,7 @@ export default function Home() {
 
         <section className="wrap section proof" id="tests">
           <div>
-            <p className="eyebrow">05 / Quality in practice</p>
+            <p className="eyebrow">06 / Quality in practice</p>
             <h2>This site has <em>its own test suite.</em></h2>
             <p className="proof-intro">
               A QA engineer&apos;s portfolio should be tested. These Playwright checks run on desktop
@@ -243,7 +267,7 @@ export default function Home() {
         <section className="band" id="background">
           <div className="wrap section background">
             <div>
-              <p className="eyebrow">06 / Beyond software</p>
+              <p className="eyebrow">07 / Beyond software</p>
               <h2>Different disciplines. <em>One curiosity for impact.</em></h2>
               <p>
                 I hold an HND in Medical Laboratory Science from Kwara State College of Health Technology.
@@ -263,7 +287,7 @@ export default function Home() {
         </section>
 
         <section className="wrap section contact" id="contact">
-          <p className="eyebrow">07 / Contact</p>
+          <p className="eyebrow">08 / Contact</p>
           <h2>Have a challenge worth <em>solving?</em></h2>
           <p className="contact-intro">
             I&apos;m open to meaningful conversations, collaborations, QA opportunities and technology projects.
