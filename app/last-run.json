@@ -26,6 +26,14 @@
       "passed": true
     },
     {
+      "title": "Student reviews move left until paused",
+      "passed": true
+    },
+    {
+      "title": "Clicking a student card opens the full review",
+      "passed": true
+    },
+    {
       "title": "The ID card keeps swinging",
       "passed": true
     },

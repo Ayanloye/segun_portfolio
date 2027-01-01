@@ -38,12 +38,31 @@ test("The profile photo loads", async ({ page }) => {
 });
 
 test("Every student photo loads", async ({ page }) => {
-  const photos = page.locator("#teaching img");
+  const photos = page.locator(".reviews-row:not([aria-hidden]) img");
   await expect(photos).toHaveCount(6);
   for (const photo of await photos.all()) {
-    await photo.scrollIntoViewIfNeeded();
     await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
   }
+});
+
+test("Student reviews move left until paused", async ({ page }) => {
+  const track = page.locator(".reviews-track");
+  const left = () => track.evaluate((el) => el.getBoundingClientRect().left);
+  const start = await left();
+  await expect.poll(left).toBeLessThan(start - 20);
+  await page.getByRole("button", { name: "Pause reviews" }).click();
+  const stopped = await left();
+  await page.waitForTimeout(400);
+  expect(await left()).toBe(stopped);
+});
+
+test("Clicking a student card opens the full review", async ({ page }) => {
+  await page.getByRole("button", { name: "Pause reviews" }).click();
+  await page.locator(".review").filter({ hasText: "Ogundoyin Clement" }).first().click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toContainText("more than just attending QA classes");
+  await dialog.getByRole("button", { name: "Close review" }).click();
+  await expect(dialog).toBeHidden();
 });
 
 test("The ID card keeps swinging", async ({ page }) => {

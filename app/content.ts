@@ -85,7 +85,7 @@ export const teaching = {
   ],
 };
 
-// Shortened from the full reviews, keeping each student's own words.
+// `quote` shows on the moving card, `full` opens when the card is clicked.
 export const students = [
   {
     name: "Akintayo Temitope",
@@ -93,6 +93,11 @@ export const students = [
     photo: "/students/akintayo-temitope.webp",
     quote:
       "The training provided me with a solid foundation in software testing, practical industry knowledge, and the confidence to tackle real-world testing challenges. Segun’s mentorship played a significant role in shaping my career.",
+    full: [
+      "My experience at Sam-tech QA Academy, under the guidance and mentorship of Segun Ayanloye, was truly impactful and instrumental in my journey to becoming a QA Engineer. The training provided me with a solid foundation in software testing, practical industry knowledge, and the confidence to tackle real-world testing challenges.",
+      "The knowledge and skills acquired during the programme have contributed significantly to my professional growth and my current role as a QA Engineer at ITEX Integrated Services.",
+      "I particularly appreciate Segun’s patience, dedication, practical teaching approach, and ability to simplify complex concepts. His mentorship played a significant role in shaping my career, and I am genuinely grateful for the experience, knowledge, and confidence I gained at Sam-tech QA Academy.",
+    ],
   },
   {
     name: "Ogundoyin Clement",
@@ -100,6 +105,13 @@ export const students = [
     photo: "/students/ogundoyin-clement.webp",
     quote:
       "He made sure I understood not just how to test software, but also the thinking and approach behind being a good QA Engineer. A lot of what I know and apply today in my career is built on the foundation he gave me.",
+    full: [
+      "My journey into Software Quality Assurance started at Sam-tech QA Academy, where I had the privilege of being trained and mentored by Mr. Segun.",
+      "My experience with him was more than just attending QA classes. He took me through different aspects of software testing, from the fundamentals of manual testing to API testing, automation testing, test case design, bug reporting, and other important QA practices. He made sure I understood not just how to test software, but also the thinking and approach behind being a good QA Engineer.",
+      "I’m particularly grateful for his patience, the time he invested in teaching me and how willing he was to share his knowledge and experience. A lot of what I know and apply today in my career is built on the foundation he gave me.",
+      "Today, I’m working as a Software Quality Assurance Engineer at VuraBeautyPlus, where I get to apply my skills, gain hands-on experience, face real-world testing challenges and continue growing in the profession.",
+      "I’m genuinely grateful to Mr. Segun and Sam-tech QA Academy for playing such an important role in my journey into tech.",
+    ],
   },
   {
     name: "Rilwan Kareem",
@@ -107,6 +119,10 @@ export const students = [
     photo: "/students/rilwan-kareem.webp",
     quote:
       "Segun played an important role in my journey into the tech industry, especially as someone with no prior technical background. He consistently supported us with job and interview opportunities, even after we had secured employment.",
+    full: [
+      "Segun played an important role in my journey into the tech industry, especially as someone with no prior technical background. The training was structured to accommodate beginners, providing the guidance and practical knowledge I needed to understand Software Quality Assurance and build a career in QA.",
+      "Beyond the training, Segun consistently supported us by sharing job and interview opportunities, providing useful interview tips and guidance, and keeping us updated on industry trends and the latest developments, even after we had secured employment. This continuous support and commitment to our professional growth made the experience particularly valuable.",
+    ],
   },
   {
     name: "Olowolayemo Olawale",
@@ -114,6 +130,10 @@ export const students = [
     photo: "/students/olowolayemo-olawale.webp",
     quote:
       "Ayanloye Segun was a great trainer who taught us to think like testers, not just follow test steps. That foundation helps me every day as a QA Engineer at Blusalt, and I’m grateful for his guidance.",
+    full: [
+      "Training at Sam-tech QA Academy gave me hands-on experience across manual, API, automation, performance, and security testing.",
+      "Ayanloye Segun was a great trainer who taught us to think like testers, not just follow test steps. That foundation helps me every day as a QA Engineer at Blusalt, and I’m grateful for his guidance.",
+    ],
   },
   {
     name: "Adeniyi Emmanuel Osatuyi",
@@ -121,6 +141,10 @@ export const students = [
     photo: "/students/adeniyi-emmanuel-osatuyi.webp",
     quote:
       "Segun’s dedication to mentorship, patience, and ability to simplify complex concepts played an important role in my professional growth. I truly appreciate his guidance and commitment to raising competent QA professionals.",
+    full: [
+      "Segun’s dedication to mentorship, patience, and ability to simplify complex concepts played an important role in my professional growth. I truly appreciate his guidance and commitment to raising competent QA professionals.",
+      "Today, I work as a Software QA Engineer at LoopScribe, applying the knowledge and skills I acquired throughout my QA journey.",
+    ],
   },
   {
     name: "Inya Chinonso Stephen",
@@ -128,6 +152,13 @@ export const students = [
     photo: "/students/inya-chinonso-stephen.webp",
     quote:
       "Beyond being a teacher, he has been a mentor who genuinely cares about the growth of his students. His patience, willingness to explain things until everyone understands, and constant encouragement have made a lasting impact on me.",
+    full: [
+      "My journey into Software Quality Assurance started at Sam-tech QA Academy, where I was part of Cohort 5 in January 2025. The six-month training gave me a solid foundation in Software QA, covering both theoretical concepts and hands-on practical experience. I had the opportunity to work on real-life projects and assignments, which helped me understand what the role entails beyond just the classroom.",
+      "One thing that makes my experience even more remarkable is the support and mentorship I received from Segun Samson Ayanloye. Beyond being a teacher, he has been a mentor who genuinely cares about the growth of his students. His patience, willingness to explain things until everyone understands, and constant encouragement have made a lasting impact on me.",
+      "Even after the initial training, he continues to organise classes, share industry updates, introduce us to better ways of testing with AI, and share job opportunities.",
+      "Today, I work as an Associate Software Quality Assurance Engineer at Prunedge Development Technologies, a journey that was made possible in part through the knowledge, guidance and support I received from Sam-tech QA Academy and Segun.",
+      "I’m genuinely grateful for the experience and the continued mentorship.",
+    ],
   },
 ];
 
