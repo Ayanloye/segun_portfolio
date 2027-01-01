@@ -103,7 +103,7 @@ export const students = [
   },
   {
     name: "Rilwan Kareem",
-    role: "Ziroopay LTD",
+    role: "Pandar (Pandar Resources Limited)",
     photo: "/students/rilwan-kareem.webp",
     quote:
       "Segun played an important role in my journey into the tech industry, especially as someone with no prior technical background. He consistently supported us with job and interview opportunities, even after we had secured employment.",
