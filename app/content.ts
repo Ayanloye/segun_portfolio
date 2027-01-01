@@ -85,6 +85,38 @@ export const teaching = {
   ],
 };
 
+// Shortened from the full reviews, keeping each student's own words.
+export const students = [
+  {
+    name: "Akintayo Temitope",
+    role: "QA Engineer, ITEX Integrated Services",
+    photo: "/students/akintayo-temitope.webp",
+    quote:
+      "The training provided me with a solid foundation in software testing, practical industry knowledge, and the confidence to tackle real-world testing challenges. Segun’s mentorship played a significant role in shaping my career.",
+  },
+  {
+    name: "Ogundoyin Clement",
+    role: "Software Quality Assurance Engineer, VuraBeautyPlus",
+    photo: "/students/ogundoyin-clement.webp",
+    quote:
+      "He made sure I understood not just how to test software, but also the thinking and approach behind being a good QA Engineer. A lot of what I know and apply today in my career is built on the foundation he gave me.",
+  },
+  {
+    name: "Rilwan Kareem",
+    role: "Sam-tech QA Academy graduate",
+    photo: "/students/rilwan-kareem.webp",
+    quote:
+      "Sam-tech played an important role in my journey into the tech industry, especially as someone with no prior technical background. They consistently supported us with job and interview opportunities, even after we had secured employment.",
+  },
+  {
+    name: "Olowolayemo Olawale",
+    role: "QA Engineer, Blusalt",
+    photo: "/students/olowolayemo-olawale.webp",
+    quote:
+      "I trained at Sam-tech in manual, API, automation, performance and security testing. I now work at Blusalt, a fintech company, where I design risk-based test cases that target where financial software tends to fail.",
+  },
+];
+
 export const products = [
   {
     name: "Clinexas",
