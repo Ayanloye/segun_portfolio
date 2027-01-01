@@ -76,6 +76,47 @@ export const jobs = [
   },
 ];
 
+export const colleagues = [
+  {
+    name: "Temitope Julius",
+    role: "Software Developer, Neptune Microfinance Bank",
+    photo: "/colleagues/temitope-julius.webp",
+    quote:
+      "What impressed me most was his ability to effectively communicate complex issues to the development team, providing clear and concise reproduction steps that made it easy for us to identify and fix defects.",
+    full: [
+      "I had the pleasure of working with Segun Ayanloye as a QA Engineer on our team at ITEX Integrated Services, where I served as a Backend Engineer. I must say, Segun was an invaluable asset to our team!",
+      "His exceptional attention to detail and thorough testing skills ensured that our applications were bug-free and met the highest quality standards. What impressed me most was his ability to effectively communicate complex issues to the development team, providing clear and concise reproduction steps that made it easy for us to identify and fix defects.",
+      "Segun’s passion for quality and his collaborative approach made him a joy to work with. He was always willing to lend a hand, provide guidance, and share knowledge to ensure the team’s success.",
+      "I highly recommend Segun Ayanloye as a QA Engineer. His skills, work ethic, and positive attitude make him an excellent addition to any team. If you’re looking for someone who will ensure your products meet the highest quality standards, look no further than Segun!",
+      "Feel free to connect with him, and I’m confident you’ll see the same level of excellence I experienced working with him.",
+    ],
+  },
+  {
+    name: "Thompson Ataha",
+    role: "Quality Assurance Engineer, Wesley Microfinance Bank",
+    photo: "/colleagues/thompson-ataha.webp",
+    quote:
+      "Segun is a good, hardworking, and competent QA engineer who always delivered high-quality results and ensured the reliability and performance of our software products.",
+    full: [
+      "I had the pleasure of working with Ayanloye Segun for 1 year at Wesley Microfinance Bank, where he was a QA engineer on my team. Segun is a good, hardworking, and competent QA engineer who always delivered high-quality results and ensured the reliability and performance of our software products.",
+      "Segun has strong knowledge and experience in various testing methodologies and tools, and is competent in writing comprehensive test cases and executing them. He also has excellent skills in automation, API testing, and web automation using Cypress, as well as programming languages such as Python and JavaScript. He was always eager to learn new technologies and best practices, and to share his insights and feedback with the team.",
+      "Segun was not only a skilled QA engineer, but also a great team player and a valuable asset to the company. He was always proactive, collaborative, and supportive of his peers and managers. He was always ready to take on new challenges and responsibilities, and to go the extra mile to ensure customer satisfaction and project success.",
+      "I highly recommend Ayanloye Segun as a QA engineer to any company or organization that values quality, professionalism, and dedication. He is a talented and hardworking QA engineer who will make a positive impact on any team or project he joins.",
+    ],
+  },
+  {
+    name: "Temitope Akinmegha",
+    role: "Full Stack Engineer (frontend focus), Oxygen X",
+    photo: "/colleagues/temitope-akinmegha.webp",
+    quote:
+      "He is a dedicated and detail-oriented Quality Assurance Engineer with a keen eye for identifying issues and ensuring product quality. I highly recommend him.",
+    full: [
+      "Working with Ayanloye Segun has been a great experience. He is a dedicated and detail-oriented Quality Assurance Engineer with a keen eye for identifying issues and ensuring product quality.",
+      "His professionalism, collaborative spirit, and commitment to excellence make him a valuable asset to any team. I highly recommend him.",
+    ],
+  },
+];
+
 export const teaching = {
   trained: "100+",
   countries: ["Nigeria", "Kenya", "Ghana", "United Kingdom", "United States"],

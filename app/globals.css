@@ -112,7 +112,7 @@ ol, ul, dl, dd, figure { margin: 0; padding: 0; list-style: none; }
 .reviews-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--muted); font: 500 16px var(--sans); cursor: pointer; }
 .reviews-toggle:hover { color: var(--text); }
 .reviews { margin: 20px max(50% - 50vw, -520px) 0; padding-block: 8px; overflow: hidden; }
-.reviews-track { display: flex; width: max-content; animation: reviews 48s linear infinite; }
+.reviews-track { display: flex; width: max-content; animation: reviews linear infinite; }
 .reviews[data-paused="true"] .reviews-track, .reviews:has(:focus-visible) .reviews-track { animation-play-state: paused; }
 @media (hover: hover) { .reviews:hover .reviews-track { animation-play-state: paused; } }
 @keyframes reviews { to { transform: translateX(-50%); } }
@@ -122,9 +122,9 @@ ol, ul, dl, dd, figure { margin: 0; padding: 0; list-style: none; }
 .review:hover { border-color: var(--blue); background: var(--raised); }
 .review-quote { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
 .review-more { margin-top: auto; color: var(--blue); font-weight: 600; font-size: 16px; }
-.student { display: flex; align-items: center; gap: 16px; font-size: 15px; line-height: 1.45; color: var(--muted); }
-.student img { flex: none; border-radius: 50%; }
-.student strong { display: block; font: 700 18px/1.4 var(--display); letter-spacing: -0.015em; color: var(--text); }
+.reviewer { display: flex; align-items: center; gap: 16px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.reviewer img { flex: none; border-radius: 50%; }
+.reviewer strong { display: block; font: 700 18px/1.4 var(--display); letter-spacing: -0.015em; color: var(--text); }
 .review-dialog { width: min(680px, 100% - 40px); max-height: min(760px, 100dvh - 40px); margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--text); overscroll-behavior: contain; }
 .review-dialog::backdrop { background: rgba(3, 6, 12, 0.8); }
 .review-full { padding: 32px; }
