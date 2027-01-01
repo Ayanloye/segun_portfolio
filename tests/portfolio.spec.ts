@@ -39,7 +39,7 @@ test("The profile photo loads", async ({ page }) => {
 
 test("Every student photo loads", async ({ page }) => {
   const photos = page.locator("#teaching img");
-  await expect(photos).toHaveCount(4);
+  await expect(photos).toHaveCount(6);
   for (const photo of await photos.all()) {
     await photo.scrollIntoViewIfNeeded();
     await expect(photo).not.toHaveJSProperty("naturalWidth", 0);

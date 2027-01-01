@@ -103,17 +103,31 @@ export const students = [
   },
   {
     name: "Rilwan Kareem",
-    role: "Sam-tech QA Academy graduate",
+    role: "Ziroopay LTD",
     photo: "/students/rilwan-kareem.webp",
     quote:
-      "Sam-tech played an important role in my journey into the tech industry, especially as someone with no prior technical background. They consistently supported us with job and interview opportunities, even after we had secured employment.",
+      "Segun played an important role in my journey into the tech industry, especially as someone with no prior technical background. He consistently supported us with job and interview opportunities, even after we had secured employment.",
   },
   {
     name: "Olowolayemo Olawale",
     role: "QA Engineer, Blusalt",
     photo: "/students/olowolayemo-olawale.webp",
     quote:
-      "I trained at Sam-tech in manual, API, automation, performance and security testing. I now work at Blusalt, a fintech company, where I design risk-based test cases that target where financial software tends to fail.",
+      "Ayanloye Segun was a great trainer who taught us to think like testers, not just follow test steps. That foundation helps me every day as a QA Engineer at Blusalt, and I’m grateful for his guidance.",
+  },
+  {
+    name: "Adeniyi Emmanuel Osatuyi",
+    role: "Software QA Engineer, LoopScribe",
+    photo: "/students/adeniyi-emmanuel-osatuyi.webp",
+    quote:
+      "Segun’s dedication to mentorship, patience, and ability to simplify complex concepts played an important role in my professional growth. I truly appreciate his guidance and commitment to raising competent QA professionals.",
+  },
+  {
+    name: "Inya Chinonso Stephen",
+    role: "Associate Software Quality Assurance Engineer, Prunedge Development Technologies",
+    photo: "/students/inya-chinonso-stephen.webp",
+    quote:
+      "Beyond being a teacher, he has been a mentor who genuinely cares about the growth of his students. His patience, willingness to explain things until everyone understands, and constant encouragement have made a lasting impact on me.",
   },
 ];
 
