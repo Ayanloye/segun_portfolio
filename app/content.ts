@@ -85,6 +85,52 @@ export const teaching = {
   ],
 };
 
+// Shortened from the full reviews, keeping each student's own words.
+export const students = [
+  {
+    name: "Akintayo Temitope",
+    role: "QA Engineer, ITEX Integrated Services",
+    photo: "/students/akintayo-temitope.webp",
+    quote:
+      "The training provided me with a solid foundation in software testing, practical industry knowledge, and the confidence to tackle real-world testing challenges. Segun’s mentorship played a significant role in shaping my career.",
+  },
+  {
+    name: "Ogundoyin Clement",
+    role: "Software Quality Assurance Engineer, VuraBeautyPlus",
+    photo: "/students/ogundoyin-clement.webp",
+    quote:
+      "He made sure I understood not just how to test software, but also the thinking and approach behind being a good QA Engineer. A lot of what I know and apply today in my career is built on the foundation he gave me.",
+  },
+  {
+    name: "Rilwan Kareem",
+    role: "QA Engineer, Pandar",
+    photo: "/students/rilwan-kareem.webp",
+    quote:
+      "Segun played an important role in my journey into the tech industry, especially as someone with no prior technical background. He consistently supported us with job and interview opportunities, even after we had secured employment.",
+  },
+  {
+    name: "Olowolayemo Olawale",
+    role: "QA Engineer, Blusalt",
+    photo: "/students/olowolayemo-olawale.webp",
+    quote:
+      "Ayanloye Segun was a great trainer who taught us to think like testers, not just follow test steps. That foundation helps me every day as a QA Engineer at Blusalt, and I’m grateful for his guidance.",
+  },
+  {
+    name: "Adeniyi Emmanuel Osatuyi",
+    role: "Software QA Engineer, LoopScribe",
+    photo: "/students/adeniyi-emmanuel-osatuyi.webp",
+    quote:
+      "Segun’s dedication to mentorship, patience, and ability to simplify complex concepts played an important role in my professional growth. I truly appreciate his guidance and commitment to raising competent QA professionals.",
+  },
+  {
+    name: "Inya Chinonso Stephen",
+    role: "Associate Software Quality Assurance Engineer, Prunedge Development Technologies",
+    photo: "/students/inya-chinonso-stephen.webp",
+    quote:
+      "Beyond being a teacher, he has been a mentor who genuinely cares about the growth of his students. His patience, willingness to explain things until everyone understands, and constant encouragement have made a lasting impact on me.",
+  },
+];
+
 export const products = [
   {
     name: "Clinexas",

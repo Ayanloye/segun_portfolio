@@ -37,6 +37,15 @@ test("The profile photo loads", async ({ page }) => {
   await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
 });
 
+test("Every student photo loads", async ({ page }) => {
+  const photos = page.locator("#teaching img");
+  await expect(photos).toHaveCount(6);
+  for (const photo of await photos.all()) {
+    await photo.scrollIntoViewIfNeeded();
+    await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
+  }
+});
+
 test("The ID card keeps swinging", async ({ page }) => {
   const swing = page.locator(".badge-swing");
   const angle = () => swing.evaluate((card) => new DOMMatrix(getComputedStyle(card).transform).b);

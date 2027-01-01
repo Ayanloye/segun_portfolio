@@ -107,6 +107,14 @@ ol, ul, dl, dd, figure { margin: 0; padding: 0; list-style: none; }
 .teaching-roles h3 { font-size: 26px; }
 .teaching-roles p { margin-top: 4px; color: var(--blue); }
 
+.students-title { margin-top: 80px; font-size: 28px; }
+.students { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+.students figure { height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding: 32px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.students blockquote { margin: 0; font-size: 18px; text-wrap: pretty; }
+.students figcaption { display: flex; align-items: center; gap: 16px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.students img { flex: none; border-radius: 50%; }
+.students strong { display: block; font: 700 18px/1.4 var(--display); letter-spacing: -0.015em; color: var(--text); }
+
 /* Products */
 .products { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .products article { display: flex; flex-direction: column; align-items: flex-start; padding: 36px; background: var(--raised); border-radius: 14px; }
@@ -205,7 +213,9 @@ ol, ul, dl, dd, figure { margin: 0; padding: 0; list-style: none; }
   .hero-eyebrow { font-size: 12px; letter-spacing: 0.04em; }
   .badge { width: 272px; }
   .portrait { height: 270px; }
-  .products { grid-template-columns: 1fr; }
+  .products, .students { grid-template-columns: 1fr; }
+  .students-title { margin-top: 56px; }
+  .students figure { padding: 24px; }
   .products article { padding: 26px; }
   .tools { padding: 24px; }
   .tools dl { grid-template-columns: 1fr; }
