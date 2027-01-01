@@ -39,7 +39,7 @@ test("The profile photo loads", async ({ page }) => {
 
 test("Every reviewer photo loads", async ({ page }) => {
   const photos = page.locator(".reviews-row:not([aria-hidden]) img");
-  await expect(photos).toHaveCount(9);
+  await expect(photos).toHaveCount(10);
   for (const photo of await photos.all()) {
     await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
   }
@@ -55,6 +55,9 @@ for (const row of [
     const start = await left();
     await expect.poll(async () => ((await left()) - start) * row.towards).toBeGreaterThan(20);
     await page.getByRole("button", { name: `Pause ${row.noun}` }).click();
+    // The browser applies the pause on its next frame, so measure after that.
+    await track.evaluate((el) => Promise.all(el.getAnimations().map((animation) => animation.ready)));
+    await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
     const stopped = await left();
     await page.waitForTimeout(400);
     expect(await left()).toBe(stopped);

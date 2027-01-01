@@ -115,6 +115,17 @@ export const colleagues = [
       "His professionalism, collaborative spirit, and commitment to excellence make him a valuable asset to any team. I highly recommend him.",
     ],
   },
+  {
+    name: "Aminat Afolabi",
+    role: "Product Manager, Conclase",
+    photo: "/colleagues/aminat-afolabi.webp",
+    quote:
+      "He brings a thoughtful approach to identifying issues and improving product quality. He’s collaborative, dependable, and a valuable addition to any engineering team.",
+    full: [
+      "I’ve had the pleasure of working with Segun and can confidently speak to his diligence, attention to detail, and commitment to delivering quality. He brings a thoughtful approach to identifying issues and improving product quality.",
+      "He’s collaborative, dependable, and a valuable addition to any engineering team. I highly recommend him.",
+    ],
+  },
 ];
 
 export const teaching = {
