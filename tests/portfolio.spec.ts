@@ -37,14 +37,46 @@ test("The profile photo loads", async ({ page }) => {
   await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
 });
 
-test("Every student photo loads", async ({ page }) => {
-  const photos = page.locator("#teaching img");
-  await expect(photos).toHaveCount(6);
+test("Every reviewer photo loads", async ({ page }) => {
+  const photos = page.locator(".reviews-row:not([aria-hidden]) img");
+  await expect(photos).toHaveCount(10);
   for (const photo of await photos.all()) {
-    await photo.scrollIntoViewIfNeeded();
     await expect(photo).not.toHaveJSProperty("naturalWidth", 0);
   }
 });
+
+for (const row of [
+  { section: "#teaching", noun: "reviews", towards: -1 },
+  { section: "#experience", noun: "recommendations", towards: 1 },
+]) {
+  test(`The ${row.noun} keep moving until paused`, async ({ page }) => {
+    const track = page.locator(`${row.section} .reviews-track`);
+    const left = () => track.evaluate((el) => el.getBoundingClientRect().left);
+    const start = await left();
+    await expect.poll(async () => ((await left()) - start) * row.towards).toBeGreaterThan(20);
+    await page.getByRole("button", { name: `Pause ${row.noun}` }).click();
+    // The browser applies the pause on its next frame, so measure after that.
+    await track.evaluate((el) => Promise.all(el.getAnimations().map((animation) => animation.ready)));
+    await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+    const stopped = await left();
+    await page.waitForTimeout(400);
+    expect(await left()).toBe(stopped);
+  });
+}
+
+for (const review of [
+  { name: "Ogundoyin Clement", noun: "reviews", text: "more than just attending QA classes" },
+  { name: "Thompson Ataha", noun: "recommendations", text: "go the extra mile" },
+]) {
+  test(`Clicking ${review.name}'s card opens the full review`, async ({ page }) => {
+    await page.getByRole("button", { name: `Pause ${review.noun}` }).click();
+    await page.locator(".review").filter({ hasText: review.name }).last().click();
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toContainText(review.text);
+    await dialog.getByRole("button", { name: "Close review" }).click();
+    await expect(dialog).toBeHidden();
+  });
+}
 
 test("The ID card keeps swinging", async ({ page }) => {
   const swing = page.locator(".badge-swing");

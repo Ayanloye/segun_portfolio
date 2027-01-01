@@ -6,7 +6,8 @@ import {
 } from "lucide-react";
 import { CopyEmail } from "@/components/CopyEmail";
 import { MobileNav } from "@/components/MobileNav";
-import { concept, expertise, jobs, nav, products, profile, siteUrl, skills, students, teaching, training } from "./content";
+import { ReviewRow } from "@/components/ReviewRow";
+import { colleagues, concept, expertise, jobs, nav, products, profile, siteUrl, skills, students, teaching, training } from "./content";
 import lastRunData from "./last-run.json";
 
 const lastRun: { date: string; tests: { title: string; passed: boolean }[] } = lastRunData;
@@ -184,6 +185,7 @@ export default function Home() {
               </li>
             ))}
           </ol>
+          <ReviewRow title="From people I’ve worked with" noun="recommendations" reviews={colleagues} direction="right" />
         </section>
 
         <section className="wrap section section-joined" id="teaching">
@@ -205,23 +207,7 @@ export default function Home() {
               ))}
             </ul>
           </div>
-          <h3 className="students-title">From my students</h3>
-          <ul className="students">
-            {students.map((student) => (
-              <li key={student.name}>
-                <figure>
-                  <blockquote>“{student.quote}”</blockquote>
-                  <figcaption>
-                    <Image src={student.photo} alt={`Portrait of ${student.name}`} width={88} height={88} />
-                    <span>
-                      <strong>{student.name}</strong>
-                      {student.role}
-                    </span>
-                  </figcaption>
-                </figure>
-              </li>
-            ))}
-          </ul>
+          <ReviewRow title="From my students" noun="reviews" reviews={students} />
         </section>
 
         <section className="band" id="work">

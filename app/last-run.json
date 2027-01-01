@@ -22,7 +22,23 @@
       "passed": true
     },
     {
-      "title": "Every student photo loads",
+      "title": "Every reviewer photo loads",
+      "passed": true
+    },
+    {
+      "title": "The reviews keep moving until paused",
+      "passed": true
+    },
+    {
+      "title": "The recommendations keep moving until paused",
+      "passed": true
+    },
+    {
+      "title": "Clicking Ogundoyin Clement's card opens the full review",
+      "passed": true
+    },
+    {
+      "title": "Clicking Thompson Ataha's card opens the full review",
       "passed": true
     },
     {
